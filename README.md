@@ -18,6 +18,6 @@ Add the image to `images/`, then add a line to `sketches` in `content.js`. Set `
 
 - Bio, email, résumé and photo: the top of `content.js`
 - Home page headline and airplane drawing: `index.html`
-- Colors and type: the top of `style.css`
+- Colors and type: the top of `style.css` (the sky gradient is the `.sky` block)
 
 The typeface is Archivo, used under the SIL Open Font License (`fonts/OFL.txt`).

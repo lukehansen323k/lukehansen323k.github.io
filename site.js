@@ -44,15 +44,15 @@ function project() {
   const i = SITE.projects.findIndex((p) => p.slug === slug);
   const main = $("main");
   if (i < 0) {
-    main.append(el("h1", {}, "Project not found"),
-      el("p", {}, el("a", { href: "index.html#work" }, "See all projects")));
+    $("#title").append(el("h1", {}, "Project not found"));
+    main.append(el("p", {}, el("a", { href: "index.html#work" }, "See all projects")));
     return;
   }
   const p = SITE.projects[i];
   document.title = titleOf(p) + " | Luke Hansen";
-  main.append(el("h1", {}, titleOf(p)),
-    el("p", { class: "lead" }, p.summary || "One sentence on what it is and what it had to do."),
-    picture(p.cover, p.coverAlt, "Main photo or render", "cover"));
+  $("#title").append(el("h1", {}, titleOf(p)),
+    el("p", { class: "lead" }, p.summary || "One sentence on what it is and what it had to do."));
+  main.append(picture(p.cover, p.coverAlt, "Main photo or render", "cover"));
 
   const facts = el("dl", { class: "facts" });
   [["Dates", p.dates], ["My part", p.role], ["Tools", p.tools]].forEach(([k, v]) =>

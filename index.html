@@ -5,18 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Luke Hansen | Projects and sketches</title>
 <meta name="description" content="Engineering projects and sketches by Luke Hansen.">
+<meta name="theme-color" content="#191d29">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="icon.svg">
 </head>
 <body data-page="home">
+<div class="sky tall">
 <header>
   <a href="index.html" aria-current="page">Luke Hansen</a>
   <nav aria-label="Main"><a href="#work">Projects</a><a href="sketchbook.html">Sketchbook</a><a href="about.html">About</a></nav>
 </header>
+<div class="wrap title">
+  <h1>Luke Hansen</h1>
+  <p class="lead">Engineering projects, and the sketches they start from.</p>
+</div>
+</div>
 <main>
-  <section class="hero">
-    <h1>Luke Hansen</h1>
-    <p class="lead">Engineering projects, and the sketches they start from.</p>
+  <section class="drawing">
     <svg viewBox="0 20 1200 600" role="img" aria-label="Top view of an airplane, half finished in ink over blue construction lines">
       <defs>
         <clipPath id="inked"><rect x="0" y="0" width="720" height="640"/></clipPath>
@@ -52,12 +57,12 @@
     <ul id="projects"></ul>
   </section>
 </main>
-<section class="band"><div>
+<section class="band"><div class="wrap">
   <h2>From the sketchbook</h2>
   <ul id="recent"></ul>
   <a href="sketchbook.html">Open the sketchbook</a>
 </div></section>
-<footer>Luke Hansen</footer>
+<div class="foot"><footer>Luke Hansen</footer></div>
 <script src="content.js"></script><script src="site.js"></script>
 </body>
 </html>
