@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke Hansen | Projects and sketches</title>
+<meta name="description" content="Engineering projects and sketches by Luke Hansen.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.svg">
+</head>
+<body data-page="home">
+<header>
+  <a href="index.html" aria-current="page">Luke Hansen</a>
+  <nav aria-label="Main"><a href="#work">Projects</a><a href="sketchbook.html">Sketchbook</a><a href="about.html">About</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Luke Hansen</h1>
+    <p class="lead">Engineering projects, and the sketches they start from.</p>
+    <svg viewBox="0 20 1200 600" role="img" aria-label="Top view of an airplane, half finished in ink over blue construction lines">
+      <defs>
+        <clipPath id="inked"><rect x="0" y="0" width="720" height="640"/></clipPath>
+        <g id="half-under">
+          <path d="M600 215 1190 290.1M600 355 1190 344.3M600 250 1190 303.6M600 285 1190 317.2"/>
+          <path d="M600 415 1150 145M1150 130V430M838.3 215V385"/>
+          <path d="M636 40V610M600 520 800 546.7M600 580 800 577.6M765 500V610"/>
+          <circle cx="838.3" cy="298" r="9"/>
+        </g>
+        <g id="half-ink">
+          <path class="solid" d="M636 219.6 1138 283.5Q1151 286 1151 300V332Q1151 345 1138 345.2L636 354.3Z"/>
+          <path class="fine" d="M649.5 354V320.9L919 325.8V349.2M930 349V326L1122.5 329.5V345.5M636 260 1151 303"/>
+          <path class="solid" d="M611 521.5 757 541Q765 543 765 550V570Q765 578 757 578.1L608 580Z"/>
+          <path class="fine" d="M612 562 765 567"/>
+        </g>
+      </defs>
+      <g class="under">
+        <path d="M600 25V615M560 48H640M540 592H660"/>
+        <ellipse cx="600" cy="230" rx="36" ry="182"/>
+        <use href="#half-under"/><use href="#half-under" transform="translate(1200) scale(-1 1)"/>
+      </g>
+      <g class="inked" clip-path="url(#inked)">
+        <use href="#half-ink"/><use href="#half-ink" transform="translate(1200) scale(-1 1)"/>
+        <path class="solid" d="M600 48C622 70 636 130 636 215V330C636 420 614 520 607 592H593C586 520 564 420 564 330V215C564 130 578 70 600 48Z"/>
+        <path class="fine" d="M600 112C614 125 620 150 620 172 620 195 612 212 600 222 588 212 580 195 580 172 580 150 586 125 600 112ZM581 165H619M600 495C604 520 604 560 600 592 596 560 596 520 600 495Z"/>
+      </g>
+      <line id="edge" y1="20" y2="620" x1="720" x2="720"/>
+    </svg>
+    <label>Sketch <input type="range" id="ink" min="0" max="100" value="60" aria-label="How much of the drawing is inked"> Ink</label>
+  </section>
+  <section class="work" id="work">
+    <h2>Projects</h2>
+    <ul id="projects"></ul>
+  </section>
+</main>
+<section class="band"><div>
+  <h2>From the sketchbook</h2>
+  <ul id="recent"></ul>
+  <a href="sketchbook.html">Open the sketchbook</a>
+</div></section>
+<footer>Luke Hansen</footer>
+<script src="content.js"></script><script src="site.js"></script>
+</body>
+</html>
